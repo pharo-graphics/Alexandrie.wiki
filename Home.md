@@ -1,11 +1,5 @@
 Welcome to the Alexandrie wiki!
 
-A 2D canvas and FFI bindings for [Pharo](https://pharo.org/) on [Cairo](https://www.cairographics.org), [FreeType](https://freetype.org/) and [Harfbuzz](https://harfbuzz.github.io/).
-
-It was born as an alternative for rendering [Bloc](https://github.com/pharo-graphics/Bloc) elements, but it is independent from Bloc.
-
-**Note:** The canvas API is unstable yet. We started coding it by following the ideas written below, but in a next version the API will take better and more stable shape.
-
 ### FFI bindings
 
 This project includes FFI bindings to Cairo and FreeType that do not depend on the bindings that exist in Pharo. 
