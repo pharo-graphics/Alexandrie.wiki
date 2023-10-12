@@ -1,8 +1,8 @@
-# FFI bindings
+# New bindings: why?
 
 This project includes FFI bindings to Cairo and FreeType that do not depend on the bindings that exist in Pharo. 
 
-Why rewriting the bindings? **What's different?**
+Why rewriting the bindings? What's different?
 
 - Document Pharo code to ease a developer to link with the C API counterpart. 
 - Offer direct access to the raw C API of the bound libraries. (See note below)
@@ -18,7 +18,7 @@ This library "converts a sequence of Unicode input into properly formatted and p
 With Harfbuzz, we get access to advanced information stored in font files, such as ligatures, that Cairo and FreeType don't get.
 
 
-### Notes
+# Notes for users
 
 Using these bindings, a developer should be able to follow a C tutorial and easily translate the code to Pharo.
 
@@ -28,6 +28,14 @@ Using these bindings, a developer should be able to follow a C tutorial and easi
 
 **Tip:** Most FFI calls in this repo have a link in the method comment to read to original documentation. 
 
-Cairo This is a good start to understand how cairo works: https://cairographics.org/tutorial/
-Examples: https://cairographics.org/cookbook/
-The API reference: https://cairographics.org/manual/index.html
+=> 
+
+Cairo:
+* This is a good start to understand how cairo works: https://cairographics.org/tutorial/
+* Examples: https://cairographics.org/cookbook/
+* The API reference: https://cairographics.org/manual/index.html
+
+Harfbuzz and FreeType:
+* Documentation: https://harfbuzz.github.io/
+* Documentation: https://freetype.org/
+* See usage in Pango and Harfbuzz utils
