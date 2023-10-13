@@ -33,3 +33,27 @@ Note:
 - The argument is a `AeCairoMatrix` (subclass of `FFIExternalStructure`), and the function will receive its address to use at output. The selector includes "Into" word in these cases.
 - The indentation in `ffiCall:`'s argument is used when several arguments are passed.
 
+External object ownership. 
+```smalltalk
+AeCairoContext >>
+unownedNewFor: targetSurface
+	"Answer a new instance with all graphics state parameters set to default values.
+	
+	See: https://www.cairographics.org/manual/cairo-cairo-t.html#cairo-create"
+
+	^ self ffiCall: #(
+		AeCairoContext
+		cairo_create (
+			AeCairoSurface targetSurface ) )
+```
+Selectors with `unowned` word transfer the responsibility of freeing/destroying it to the caller (sender for us).
+Typically above method is accompanied by another method that sends `autoRelease` to the newly created object:
+```smalltalk
+AeCairoContext >>
+newFor: aSurface
+
+	^ (self unownedNewFor: aSurface)
+		initializeWith: aSurface;
+		autoRelease;
+		yourself
+```
