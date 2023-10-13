@@ -60,3 +60,4 @@ newFor: aSurface
 		autoRelease;
 		yourself
 ```
+Note the surface is passed to `initializeWith:`, which will store it in an instance variable. The reason is ensuring the Pharo's Garbage Collector doesn't release the surface while the context still needs it alive.
