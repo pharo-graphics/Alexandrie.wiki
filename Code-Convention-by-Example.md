@@ -1,5 +1,7 @@
 We will show code convention about FFI calls with some examples.
 
+### Simplest case
+
 A function call binding can be as simple as:
 ```smalltalk
 AeCairoContext >>
@@ -10,11 +12,13 @@ closePath
 
 	self ffiCall: #( void cairo_close_path ( self ) )
 ```
-Notes:
+Please note:
 - The answer is just self (in the absence of `^`) as the function returns void.
 - The `See:` links to the official documentation for this function.
 - The comment is an adaptation and often a simplification of official documentation.
 
+### Fetching information in an argument
+Often to retrieve complex information, a function receives a pointer to an external struct.
 ```smalltalk
 AeCairoContext >>
 getMatrixInto: aCairoMatrix
@@ -28,12 +32,12 @@ getMatrixInto: aCairoMatrix
 			self,
 			AeCairoMatrix *aCairoMatrix ) )
 ```
-
 Note:
 - The argument is a `AeCairoMatrix` (subclass of `FFIExternalStructure`), and the function will receive its address to use at output. The selector includes "Into" word in these cases.
 - The indentation in `ffiCall:`'s argument is used when several arguments are passed.
 
-External object ownership. 
+### Ownership transferred to caller
+Within Alexandrie bindings, selectors with the `unowned` word will transfer the responsibility of freeing/destroying it to the caller (sender for us).
 ```smalltalk
 AeCairoContext >>
 unownedNewFor: targetSurface
@@ -46,7 +50,6 @@ unownedNewFor: targetSurface
 		cairo_create (
 			AeCairoSurface targetSurface ) )
 ```
-Selectors with `unowned` word transfer the responsibility of freeing/destroying it to the caller (sender for us).
 Typically above method is accompanied by another method that sends `autoRelease` to the newly created object:
 ```smalltalk
 AeCairoContext >>
