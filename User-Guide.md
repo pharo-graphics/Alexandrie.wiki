@@ -16,10 +16,16 @@ However, it is hard to understand our examples in Pharo without grasping how the
 
 Cairo:
 * This is a good start to understand how cairo works: https://cairographics.org/tutorial/
-* Examples: https://cairographics.org/cookbook/
+* "Cookbook" examples: https://cairographics.org/cookbook/
 * The API reference: https://cairographics.org/manual/index.html
 
 Harfbuzz and FreeType:
-* Documentation: https://harfbuzz.github.io/
-* Documentation: https://freetype.org/
-* See usage in Pango and Harfbuzz utils
+They provide documentation in https://harfbuzz.github.io/ and https://freetype.org/
+
+In general, downloading and browsing other user projects is a good source of examples of use:
+- Pango: https://gitlab.gnome.org/GNOME/pango
+- Harfbuzz CLI tools: https://harfbuzz.github.io/utilities.html#utilities-command-line-tools
+- Mozilla's gecko-dev: https://github.com/mozilla/gecko-dev
+- WebKit: https://github.com/WebKit/WebKit
+- inkscape: https://gitlab.com/inkscape/inkscape
+- GTK: https://gitlab.gnome.org/GNOME/gtk
