@@ -1,8 +1,8 @@
 Welcome to the Alexandrie wiki!
 
-## Install
+ATTENTION ‼️ 👉 There are other Wiki pages! don't forget to have a look at them on the side bar's table of contents.
 
-Load in a Pharo 11 or 12:
+To load in a Pharo 11 or 12:
 
 ```smalltalk
 Metacello new
@@ -11,4 +11,4 @@ Metacello new
         load.
 ```
 
-👉 There are other Wiki pages! don't forget to have a look at them on the side bar's table of contents.
+
