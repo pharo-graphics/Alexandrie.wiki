@@ -1,8 +1,5 @@
 Welcome to the Alexandrie wiki!
 
-ATTENTION ‼️ 👉 Check at the Table of Contents on the Side Bar.
-
----
 
 To load in a Pharo 11 or 12:
 
@@ -13,4 +10,7 @@ Metacello new
         load.
 ```
 
+---
+
+🚨 This wiki doesn't end here 🚨 See more pages on the Side Bar 👉 👉 👉
 
