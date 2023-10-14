@@ -10,7 +10,7 @@ AeFTLibrary newInitialized versionString.
 AeHarfbuzzLibrary uniqueInstance versionString.
 ```
 
-**Using system dependencies**
+**Using system dependencies (Mac OS)**
 
 Follow the following steps on Mac, or adapt them to other system.
 
@@ -41,3 +41,8 @@ To run benchmarks from Terminal (an example):
 ./pharo-vm/Pharo.app/Contents/MacOS/Pharo --headless Pharo.image eval "AeBenchFigureGridRunner new run"
 ./pharo-vm1/Pharo.app/Contents/MacOS/Pharo --headless Pharo.image eval "AeBenchFigureGridRunner new run"
 ```
+
+**Using system dependencies (Windows)**
+Adapt previous steps but replacing first step with downloading and uncompressing latest Harfbuzz release zip bundle.
+You will get dlls for our dependencies (libpng, libpixman, libharfbuzz, libfreetype, libfontconfig, libcairo).
+Place them in the same directory as the Pharo image, and the FFI library finder should find them :)
