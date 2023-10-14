@@ -1,6 +1,8 @@
 Welcome to the Alexandrie wiki!
 
-ATTENTION ‼️ 👉 There are other Wiki pages! don't forget to have a look at them on the side bar's table of contents.
+ATTENTION ‼️ 👉 Check at the Table of Contents on the Side Bar.
+
+---
 
 To load in a Pharo 11 or 12:
 
