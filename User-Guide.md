@@ -29,3 +29,4 @@ In general, downloading and browsing other user projects is a good source of exa
 - WebKit: https://github.com/WebKit/WebKit
 - inkscape: https://gitlab.com/inkscape/inkscape
 - GTK: https://gitlab.gnome.org/GNOME/gtk
+- SDL_ttf: https://github.com/libsdl-org/SDL_ttf (Harfbuzz, FreeType, SDL)
