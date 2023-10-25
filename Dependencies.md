@@ -42,7 +42,19 @@ To run benchmarks from Terminal (an example):
 ./pharo-vm1/Pharo.app/Contents/MacOS/Pharo --headless Pharo.image eval "AeBenchFigureGridRunner new run"
 ```
 
-**Using system dependencies (Windows)**
-Adapt previous steps but replacing first step with downloading and uncompressing latest Harfbuzz release zip bundle.
-You will get dlls for our dependencies (libpng, libpixman, libharfbuzz, libfreetype, libfontconfig, libcairo).
-Place them in the same directory as the Pharo image, and the FFI library finder should find them :)
+**Using downloaded dependencies in Windows**
+Adapt previous steps: 
+
+Step 1 can be adapted to downloading and uncompressing [latest Harfbuzz release zip bundle](https://github.com/harfbuzz/harfbuzz/releases).
+You will get DLLs for our dependencies (libpng, libpixman, libharfbuzz, libfreetype, libfontconfig, libcairo).
+Place them in the same directory as the Pharo image, and the FFI library finder should find them.
+
+Step 3 can translate to:
+```bash
+cp -r pharo-vm pharo-vm1
+for LIB_PREFIX in libpng libpixman libharfbuzz libfreetype libfontconfig libcairo
+do 
+  rm -fv pharo-vm1/${LIB_PREFIX}*.dll
+done
+```bash
+(In a Git Bash terminal)
