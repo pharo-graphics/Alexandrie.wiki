@@ -10,7 +10,7 @@ AeFTLibrary newInitialized versionString.
 AeHarfbuzzLibrary uniqueInstance versionString.
 ```
 
-**Using system dependencies (Mac OS)**
+**Mac: Use system dependencies (brew)**
 
 Follow the following steps on Mac, or adapt them to other system.
 
@@ -42,7 +42,8 @@ To run benchmarks from Terminal (an example):
 ./pharo-vm1/Pharo.app/Contents/MacOS/Pharo --headless Pharo.image eval "AeBenchFigureGridRunner new run"
 ```
 
-**Using downloaded dependencies in Windows**
+**Windows: Use downloaded dependencies**
+
 Adapt previous steps: 
 
 Step 1 can be adapted to downloading and uncompressing [latest Harfbuzz release zip bundle](https://github.com/harfbuzz/harfbuzz/releases).
