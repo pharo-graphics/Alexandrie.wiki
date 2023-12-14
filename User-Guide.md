@@ -16,7 +16,8 @@ Also, this browser can help to find FFI calls: https://github.com/tinchodias/FFI
 ## Learning
 
 We created tests that can be good source of examples, such as `AeCairoExamplesRenderTest` and siblings. 
-On these test suites, each method creates a surface and a context to draw, and in many cases you can easily copy and paste into a Workspace and play with it.
+On these test suites, each method creates a surface and a context to draw.
+Such tests can serve as a good starting point: copy the code into a Workspace and play with it.
 
 However, it is hard to understand our examples in Pharo without grasping how the underlaying C library really works. The following are some recommended lectures at this respect:
 
