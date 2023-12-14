@@ -2,13 +2,13 @@ One of the guiding ideas of Alexandrie is that, for a developer, it should strai
 A good example at this respect is `AeCairoMigratedRenderTest`, which contains original cairo tests translated to our bindings.
 
 To find how a C API function is bound in Pharo, you can do these simple steps: 
-1. copy the C function name 
+1. copy the C name (either function name, type, struct, enum, etc.)
 2. paste it on any Pharo text editor
 3. right click and select "Method source with it" in the context menu.
 If there is a method with that name, then start browsing the class, senders, etc. to learn how to use it.
 If no method contains it, then you can add it by yourself "by example": find a similar binding to another FFI call. It is often simple.
 
-Most FFI calls in this repo have a link in the method comment to read to original documentation. Check our code convention for more information.
+Most FFI calls in this repository have a link in the method comment to read to original documentation. Check our code convention for more information.
 
 Additionally, we created usage examples. Some of them can be found in `AeCairoExamplesRenderTest`, where each method creates a surface and a context to draw.
 
