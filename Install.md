@@ -1,21 +1,19 @@
-Welcome to the Alexandrie wiki!
-
 To load `master` branch:
 
 ```smalltalk
 Metacello new
         baseline: 'Alexandrie';
         repository: 'github://pharo-graphics/Alexandrie/src';
-        load.
+        load
 ```
 
 This is an example of more customized load, with:
-- `dev` branch and 
+- `dev` branch, and 
 - `ffi-minimal` Baseline group
 
 ```smalltalk
 Metacello new
         baseline: 'Alexandrie';
         repository: 'github://pharo-graphics/Alexandrie:dev/src';
-        load: 'ffi-minimal'.
+        load: 'ffi-minimal'
 ```
