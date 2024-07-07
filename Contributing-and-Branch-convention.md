@@ -6,7 +6,7 @@ Long term branches:
 - "Pharo12" branch, more conservative than "master", is the branch that's loaded from Pharo IDE -> World Menu -> Library -> Load Toplo and Bloc.
 
 Short-term branches:
-- CamelCased named branches for features.
+- CamelCased named branches, for features.
 - Iceberg-style issue-fix branch names.
 
 Release tags: We use the regular semantic versioning convention for naming them, but using the "v" prefix.
