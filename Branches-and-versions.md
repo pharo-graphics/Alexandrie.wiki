@@ -11,7 +11,7 @@ The following items summarize the meaning and convention for current and future 
 - CamelCased named branches, for features.
 - Iceberg-style issue-fix branch names.
 
-Release tags: We use the regular semantic versioning convention for naming them, but using the "v" prefix.
+**Release tags**: We use the regular semantic versioning convention for naming them, but using the "v" prefix.
 
 ## Other guidelines
 
