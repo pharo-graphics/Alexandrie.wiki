@@ -1,22 +1,22 @@
-## Branch naming convention
+## In Short
 
-The following items summarize the meaning and convention for current and future branches of this repository:
+The following are the conventions for tags and branches for this repository.
+
+**Release tags**: Usual semantic versioning convention prefixed with a "v". Users will preferably depend on them.
 
 **Long-term** branches:
-- `master` branch, for a stable ("integration") version. This branch should always have a working in the most recent Pharo version.
-- `dev` branch, for development and where Pull Requests are merged.
-- `Pharo12` branch, more conservative than `master`, is the branch that's loaded from Pharo IDE -> World Menu -> Library -> Load Toplo and Bloc.
+- `dev` branch is unstable: the default target for contributions (pull requests).
+- `master` branch is stable: Users might depend on this branch if a release tag is not available.
+- `PharoXX` are stable "preview" branches that are loaded as preview from Pharo. (World Menu -> Library -> Load Toplo and Bloc)
 
 **Short-term** branches:
-- CamelCased named branches, for features.
-- Iceberg-style issue-fix branch names.
+- CamelCased named branches, for features
+- Iceberg-generated issue branch names
 
-**Release tags**: We use the regular semantic versioning convention for naming them, but using the "v" prefix.
+## Details
 
-## Guidelines
+**Users**. We expect that users depend on our release tags, or alternatively `master` branch.
 
-**Contributions**. When a short-term branch is ready for review, developers will create PRs to `dev` branch. The integrators or main developers have the responsibility to review, accept or reject it. When they consider `dev` is stable enough, the integrators will promote the new changes onto `master` or `Pharo12`.
+**Releases**. To have repeatable builds, released versions must only depend on fixed versions. A fixed version is either a git tag, or a git commit id. The latter is only a last resource; only if it is too hard to create a tag in the other repository, because we cannot control).
 
-**Releases**. We need to have repeatable builds for released versions. Then, our released version must only refer to fixed versions of our dependencies. A fixed reference is either a git tag, or a git commit id. But the latter is only a last resource; only if it is too hard to create a tag in the other repository, because we cannot control).
-
-**Users**. Other projects that depend on this repository should point to released tags when possible, or `master` otherwise.
+**Contribution workflow**. Contributors are free to create branches either on their own forks, or on the main repository following the short-term branches convention described above. They submit a PR to `dev` branch when the contribution is ready for review. The integrators have the responsibility to review/merge/reject it. After merge, the changes are evaluated in action, and at some points should be promoted onto `master` and to the preview branches.
