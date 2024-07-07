@@ -17,3 +17,9 @@ Metacello new
         repository: 'github://pharo-graphics/Alexandrie:dev/src';
         load: 'ffi-minimal'
 ```
+
+Add Alexandrie to your project's Baseline with:
+
+```Smalltalk
+spec baseline: 'Alexandrie' with: [ spec repository: 'github://pharo-graphics/Alexandrie:master/src' ].
+```
