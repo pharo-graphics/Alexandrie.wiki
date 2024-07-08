@@ -3,23 +3,23 @@ To load `master` branch:
 ```smalltalk
 Metacello new
         baseline: 'Alexandrie';
-        repository: 'github://pharo-graphics/Alexandrie/src';
+        repository: 'github://pharo-graphics/Alexandrie:master/src';
         load
 ```
 
 This is an example of more customized load, with:
-- `dev` branch, and 
+- `v2.0.0` released version, and 
 - `ffi-minimal` Baseline group
 
 ```smalltalk
 Metacello new
         baseline: 'Alexandrie';
-        repository: 'github://pharo-graphics/Alexandrie:dev/src';
+        repository: 'github://pharo-graphics/Alexandrie:v2.0.0/src';
         load: 'ffi-minimal'
 ```
 
-Add Alexandrie to your project's Baseline with:
+Add this project to your Baseline with:
 
 ```Smalltalk
-spec baseline: 'Alexandrie' with: [ spec repository: 'github://pharo-graphics/Alexandrie:master/src' ].
+spec baseline: 'Alexandrie' with: [ spec repository: 'github://pharo-graphics/Alexandrie:v2.0.0/src' ].
 ```
