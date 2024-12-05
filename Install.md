@@ -14,12 +14,12 @@ This is an example of more customized load, with:
 ```smalltalk
 Metacello new
         baseline: 'Alexandrie';
-        repository: 'github://pharo-graphics/Alexandrie:v2.0.0/src';
+        repository: 'github://pharo-graphics/Alexandrie:v2.2.0/src';
         load: 'ffi-minimal'
 ```
 
 Add this project to your Baseline with:
 
 ```Smalltalk
-spec baseline: 'Alexandrie' with: [ spec repository: 'github://pharo-graphics/Alexandrie:v2.0.0/src' ].
+spec baseline: 'Alexandrie' with: [ spec repository: 'github://pharo-graphics/Alexandrie:v2.2.0/src' ].
 ```
